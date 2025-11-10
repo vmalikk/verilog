@@ -1,0 +1,8 @@
+Time resolution is 1 ps
+t=10000 | sum=0000 (0)  CarryOut=1  ||  A=1010 (10)  B=0110 (6)
+t=20000 | sum=0000 (0)  CarryOut=1  ||  A=1111 (15)  B=0001 (1)
+t=30000 | sum=0000 (0)  CarryOut=1  ||  A=1000 (8)  B=1000 (8)
+t=40000 | sum=0000 (0)  CarryOut=0  ||  A=0000 (0)  B=0000 (0)
+t=50000 | sum=1000 (8)  CarryOut=0  ||  A=0111 (7)  B=0001 (1)
+t=60000 | sum=1110 (14)  CarryOut=1  ||  A=1111 (15)  B=1111 (15)
+$finish called at time : 60 ns : File "C:/ECE310Fall2025-Projects/Lab2/Lab2.srcs/sources_1/new/Lab1.v" Line 103

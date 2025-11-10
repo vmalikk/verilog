@@ -1,0 +1,14 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../2025.1/Vivado/data/rsb/busdef" \
+"../../../../project_2.srcs/sources_1/new/adder8bit.v" \
+"../../../../project_2.srcs/sources_1/new/controller.v" \
+"../../../../project_2.srcs/sources_1/new/datapath.v" \
+"../../../../project_2.srcs/sources_1/new/project2.v" \
+"../../../../project_2.srcs/sources_1/new/subtractor9bit.v" \
+"../../../../project_2.srcs/sim_1/new/project2_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

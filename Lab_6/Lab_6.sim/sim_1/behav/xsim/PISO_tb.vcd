@@ -1,0 +1,354 @@
+$date
+   Sun Nov  2 23:23:19 2025
+$end
+
+$version
+  2025.1.0
+  $dumpfile ("PISO_tb.vcd") 
+$end
+
+$timescale
+  1ps
+$end
+
+$scope module PISO_tb $end
+$var reg 8 ! parallel_in [7:0] $end
+$var reg 1 " load $end
+$var reg 1 # clk $end
+$var reg 1 $ rst $end
+$var reg 1 % shift $end
+$var wire 1 & serial_out $end
+$var reg 8 ' captured [7:0] $end
+$var reg 1 ( s $end
+$var integer 32 ) i [31:0] $end
+$scope module dut $end
+$var wire 8 * parallel_in [7:0] $end
+$var wire 1 + load $end
+$var wire 1 , clk $end
+$var wire 1 - rst $end
+$var wire 1 . shift $end
+$var reg 1 / serial_out $end
+$var reg 8 0 shift_register [7:0] $end
+$var reg 8 1 next_shift_register [7:0] $end
+$var reg 1 2 next_serial_out $end
+$upscope $end
+$scope task sync_reset $end
+$upscope $end
+$scope task shift_once_and_sample $end
+$var reg 1 3 sbit $end
+$upscope $end
+$scope task shift_n_collect $end
+$var integer 32 4 n [31:0] $end
+$var reg 8 5 collected [7:0] $end
+$var integer 32 6 i [31:0] $end
+$var reg 1 7 s $end
+$upscope $end
+$scope task do_load $end
+$var reg 8 8 val [7:0] $end
+$upscope $end
+$scope task expect_eq8 $end
+$var reg 8 9 got [7:0] $end
+$var reg 8 : exp [7:0] $end
+$upscope $end
+$scope task expect_bit $end
+$var reg 1 ; got $end
+$var reg 1 < exp $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+
+#0
+$dumpvars
+b0 !
+0"
+0#
+1$
+0%
+x&
+bx '
+x(
+bx )
+b0 *
+0+
+0,
+1-
+0.
+x/
+bx 0
+bx 1
+x2
+x3
+bx 4
+bx 5
+bx 6
+x7
+bx 8
+bx 9
+bx :
+x;
+x<
+$end
+
+#5000
+1#
+0&
+1,
+0/
+b0 0
+b0 1
+02
+
+#10000
+0#
+0,
+
+#15000
+1#
+0$
+1,
+0-
+
+#20000
+0#
+0,
+
+#25000
+1#
+1,
+
+#30000
+0#
+1%
+0,
+1.
+
+#35000
+1#
+1,
+03
+
+#40000
+0#
+0%
+0(
+0,
+0.
+0;
+0<
+
+#45000
+1#
+1,
+
+#50000
+0#
+1%
+0,
+1.
+
+#55000
+1#
+1,
+
+#60000
+0#
+0%
+0,
+0.
+b10110010 8
+
+#65000
+1#
+1,
+
+#70000
+b10110010 !
+1"
+0#
+b10110010 *
+1+
+0,
+
+#75000
+1#
+1,
+
+#80000
+0"
+0#
+0+
+0,
+b1000 4
+b0 5
+b0 6
+
+#85000
+1#
+1,
+
+#90000
+0#
+1%
+0,
+1.
+
+#95000
+1#
+1,
+
+#100000
+0#
+0%
+0,
+0.
+b1 6
+07
+
+#105000
+1#
+1,
+
+#110000
+0#
+1%
+0,
+1.
+
+#115000
+1#
+1,
+
+#120000
+0#
+0%
+0,
+0.
+b10 6
+
+#125000
+1#
+1,
+
+#130000
+0#
+1%
+0,
+1.
+
+#135000
+1#
+1,
+
+#140000
+0#
+0%
+0,
+0.
+b11 6
+
+#145000
+1#
+1,
+
+#150000
+0#
+1%
+0,
+1.
+
+#155000
+1#
+1,
+
+#160000
+0#
+0%
+0,
+0.
+b100 6
+
+#165000
+1#
+1,
+
+#170000
+0#
+1%
+0,
+1.
+
+#175000
+1#
+1,
+
+#180000
+0#
+0%
+0,
+0.
+b101 6
+
+#185000
+1#
+1,
+
+#190000
+0#
+1%
+0,
+1.
+
+#195000
+1#
+1,
+
+#200000
+0#
+0%
+0,
+0.
+b110 6
+
+#205000
+1#
+1,
+
+#210000
+0#
+1%
+0,
+1.
+
+#215000
+1#
+1,
+
+#220000
+0#
+0%
+0,
+0.
+b111 6
+
+#225000
+1#
+1,
+
+#230000
+0#
+1%
+0,
+1.
+
+#235000
+1#
+1,
+
+#240000
+0#
+0%
+b0 '
+0,
+b1000 6
+b0 9
+b10110010 :

@@ -1,0 +1,11 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+C:/ECE310Fall2025-Projects/project_2/project_2.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,,,,,,,
+C:/ECE310Fall2025-Projects/project_2/project_2.srcs/sim_1/new/project2_tb.v,1761158202,verilog,,,,project_2_tb,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+C:/ECE310Fall2025-Projects/project_2/project_2.srcs/sources_1/new/adder8bit.v,1761160663,verilog,,C:/ECE310Fall2025-Projects/project_2/project_2.srcs/sources_1/new/controller.v,,adder8bit;fullAdder,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+C:/ECE310Fall2025-Projects/project_2/project_2.srcs/sources_1/new/controller.v,1761164359,verilog,,C:/ECE310Fall2025-Projects/project_2/project_2.srcs/sources_1/new/datapath.v,,controller,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+C:/ECE310Fall2025-Projects/project_2/project_2.srcs/sources_1/new/datapath.v,1761162366,verilog,,C:/ECE310Fall2025-Projects/project_2/project_2.srcs/sources_1/new/project2.v,,datapath,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+C:/ECE310Fall2025-Projects/project_2/project_2.srcs/sources_1/new/project2.v,1761166113,verilog,,C:/ECE310Fall2025-Projects/project_2/project_2.srcs/sources_1/new/subtractor9bit.v,,Project2,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+C:/ECE310Fall2025-Projects/project_2/project_2.srcs/sources_1/new/subtractor9bit.v,1761160877,verilog,,C:/ECE310Fall2025-Projects/project_2/project_2.srcs/sim_1/new/project2_tb.v,,invertB;subtractor9bit;subtractor_3bit,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,

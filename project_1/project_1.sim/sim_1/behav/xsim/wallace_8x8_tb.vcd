@@ -1,0 +1,1804 @@
+$date
+   Thu Sep 18 23:06:05 2025
+$end
+
+$version
+  2025.1.0
+  $dumpfile ("wallace_8x8_tb.vcd") 
+$end
+
+$timescale
+  1ps
+$end
+
+$scope module wallace_8x8_tb $end
+$var reg 8 ! a [7:0] $end
+$var reg 8 " b [7:0] $end
+$var wire 16 # prod [15:0] $end
+$var reg 16 $ expected_prod [15:0] $end
+$var integer 32 % i [31:0] $end
+$var integer 32 & j [31:0] $end
+$var integer 32 ' error_count [31:0] $end
+$var integer 32 ( test_count [31:0] $end
+$var integer 32 ) error_file [31:0] $end
+$scope module uut $end
+$var wire 8 * a [7:0] $end
+$var wire 8 + b [7:0] $end
+$var wire 16 # prod [15:0] $end
+$var wire 1 , fa0s $end
+$var wire 1 - fa1s $end
+$var wire 1 . fa2s $end
+$var wire 1 / fa3s $end
+$var wire 1 0 fa4s $end
+$var wire 1 1 fa5s $end
+$var wire 1 2 fa6s $end
+$var wire 1 3 fa7s $end
+$var wire 1 4 fa8s $end
+$var wire 1 5 fa9s $end
+$var wire 1 6 fa10s $end
+$var wire 1 7 fa11s $end
+$var wire 1 8 fa12s $end
+$var wire 1 9 fa13s $end
+$var wire 1 : fa14s $end
+$var wire 1 ; fa15s $end
+$var wire 1 < fa16s $end
+$var wire 1 = fa17s $end
+$var wire 1 > fa18s $end
+$var wire 1 ? fa19s $end
+$var wire 1 @ fa20s $end
+$var wire 1 A fa21s $end
+$var wire 1 B fa22s $end
+$var wire 1 C fa23s $end
+$var wire 1 D fa24s $end
+$var wire 1 E fa25s $end
+$var wire 1 F fa26s $end
+$var wire 1 G fa27s $end
+$var wire 1 H fa28s $end
+$var wire 1 I fa29s $end
+$var wire 1 J fa30s $end
+$var wire 1 K fa31s $end
+$var wire 1 L fa32s $end
+$var wire 1 M fa33s $end
+$var wire 1 N fa34s $end
+$var wire 1 O fa35s $end
+$var wire 1 P fa36s $end
+$var wire 1 Q fa37s $end
+$var wire 1 R fa38s $end
+$var wire 1 S fa39s $end
+$var wire 1 T fa40s $end
+$var wire 1 U fa41s $end
+$var wire 1 V fa42s $end
+$var wire 1 W fa43s $end
+$var wire 1 X fa44s $end
+$var wire 1 Y fa45s $end
+$var wire 1 Z fa46s $end
+$var wire 1 [ fa47s $end
+$var wire 1 \ fa0c $end
+$var wire 1 ] fa1c $end
+$var wire 1 ^ fa2c $end
+$var wire 1 _ fa3c $end
+$var wire 1 ` fa4c $end
+$var wire 1 a fa5c $end
+$var wire 1 b fa6c $end
+$var wire 1 c fa7c $end
+$var wire 1 d fa8c $end
+$var wire 1 e fa9c $end
+$var wire 1 f fa10c $end
+$var wire 1 g fa11c $end
+$var wire 1 h fa12c $end
+$var wire 1 i fa13c $end
+$var wire 1 j fa14c $end
+$var wire 1 k fa15c $end
+$var wire 1 l fa16c $end
+$var wire 1 m fa17c $end
+$var wire 1 n fa18c $end
+$var wire 1 o fa19c $end
+$var wire 1 p fa20c $end
+$var wire 1 q fa21c $end
+$var wire 1 r fa22c $end
+$var wire 1 s fa23c $end
+$var wire 1 t fa24c $end
+$var wire 1 u fa25c $end
+$var wire 1 v fa26c $end
+$var wire 1 w fa27c $end
+$var wire 1 x fa28c $end
+$var wire 1 y fa29c $end
+$var wire 1 z fa30c $end
+$var wire 1 { fa31c $end
+$var wire 1 | fa32c $end
+$var wire 1 } fa33c $end
+$var wire 1 ~ fa34c $end
+$var wire 1 !! fa35c $end
+$var wire 1 "! fa36c $end
+$var wire 1 #! fa37c $end
+$var wire 1 $! fa38c $end
+$var wire 1 %! fa39c $end
+$var wire 1 &! fa40c $end
+$var wire 1 '! fa41c $end
+$var wire 1 (! fa42c $end
+$var wire 1 )! fa43c $end
+$var wire 1 *! fa44c $end
+$var wire 1 +! fa45c $end
+$var wire 1 ,! fa46c $end
+$var wire 1 -! fa47c $end
+$var wire 1 .! ha0s $end
+$var wire 1 /! ha1s $end
+$var wire 1 0! ha2s $end
+$var wire 1 1! ha3s $end
+$var wire 1 2! ha4s $end
+$var wire 1 3! ha5s $end
+$var wire 1 4! ha6s $end
+$var wire 1 5! ha7s $end
+$var wire 1 6! ha8s $end
+$var wire 1 7! ha9s $end
+$var wire 1 8! ha10s $end
+$var wire 1 9! ha11s $end
+$var wire 1 :! ha12s $end
+$var wire 1 ;! ha13s $end
+$var wire 1 <! ha14s $end
+$var wire 1 =! ha15s $end
+$var wire 1 >! ha16s $end
+$var wire 1 ?! ha0c $end
+$var wire 1 @! ha1c $end
+$var wire 1 A! ha2c $end
+$var wire 1 B! ha3c $end
+$var wire 1 C! ha4c $end
+$var wire 1 D! ha5c $end
+$var wire 1 E! ha6c $end
+$var wire 1 F! ha7c $end
+$var wire 1 G! ha8c $end
+$var wire 1 H! ha9c $end
+$var wire 1 I! ha10c $end
+$var wire 1 J! ha11c $end
+$var wire 1 K! ha12c $end
+$var wire 1 L! ha13c $end
+$var wire 1 M! ha14c $end
+$var wire 1 N! ha15c $end
+$var wire 1 O! ha16c $end
+$scope module ha0 $end
+$var wire 1 .! sum $end
+$var wire 1 ?! CarryOut $end
+$var wire 1 P! A $end
+$var wire 1 Q! B $end
+$upscope $end
+$scope module fa0 $end
+$var wire 1 , sum $end
+$var wire 1 \ CarryOut $end
+$var wire 1 R! A $end
+$var wire 1 S! B $end
+$var wire 1 T! CarryIn $end
+$var wire 1 U! w1 $end
+$var wire 1 V! w2 $end
+$var wire 1 W! w3 $end
+$upscope $end
+$scope module fa1 $end
+$var wire 1 - sum $end
+$var wire 1 ] CarryOut $end
+$var wire 1 X! A $end
+$var wire 1 Y! B $end
+$var wire 1 Z! CarryIn $end
+$var wire 1 [! w1 $end
+$var wire 1 \! w2 $end
+$var wire 1 ]! w3 $end
+$upscope $end
+$scope module fa2 $end
+$var wire 1 . sum $end
+$var wire 1 ^ CarryOut $end
+$var wire 1 ^! A $end
+$var wire 1 _! B $end
+$var wire 1 `! CarryIn $end
+$var wire 1 a! w1 $end
+$var wire 1 b! w2 $end
+$var wire 1 c! w3 $end
+$upscope $end
+$scope module fa3 $end
+$var wire 1 / sum $end
+$var wire 1 _ CarryOut $end
+$var wire 1 d! A $end
+$var wire 1 e! B $end
+$var wire 1 f! CarryIn $end
+$var wire 1 g! w1 $end
+$var wire 1 h! w2 $end
+$var wire 1 i! w3 $end
+$upscope $end
+$scope module fa4 $end
+$var wire 1 0 sum $end
+$var wire 1 ` CarryOut $end
+$var wire 1 j! A $end
+$var wire 1 k! B $end
+$var wire 1 l! CarryIn $end
+$var wire 1 m! w1 $end
+$var wire 1 n! w2 $end
+$var wire 1 o! w3 $end
+$upscope $end
+$scope module fa5 $end
+$var wire 1 1 sum $end
+$var wire 1 a CarryOut $end
+$var wire 1 p! A $end
+$var wire 1 q! B $end
+$var wire 1 r! CarryIn $end
+$var wire 1 s! w1 $end
+$var wire 1 t! w2 $end
+$var wire 1 u! w3 $end
+$upscope $end
+$scope module ha2 $end
+$var wire 1 0! sum $end
+$var wire 1 A! CarryOut $end
+$var wire 1 v! A $end
+$var wire 1 w! B $end
+$upscope $end
+$scope module ha1 $end
+$var wire 1 /! sum $end
+$var wire 1 @! CarryOut $end
+$var wire 1 x! A $end
+$var wire 1 y! B $end
+$upscope $end
+$scope module fa6 $end
+$var wire 1 2 sum $end
+$var wire 1 b CarryOut $end
+$var wire 1 z! A $end
+$var wire 1 {! B $end
+$var wire 1 |! CarryIn $end
+$var wire 1 }! w1 $end
+$var wire 1 ~! w2 $end
+$var wire 1 !" w3 $end
+$upscope $end
+$scope module fa7 $end
+$var wire 1 3 sum $end
+$var wire 1 c CarryOut $end
+$var wire 1 "" A $end
+$var wire 1 #" B $end
+$var wire 1 $" CarryIn $end
+$var wire 1 %" w1 $end
+$var wire 1 &" w2 $end
+$var wire 1 '" w3 $end
+$upscope $end
+$scope module fa8 $end
+$var wire 1 4 sum $end
+$var wire 1 d CarryOut $end
+$var wire 1 (" A $end
+$var wire 1 )" B $end
+$var wire 1 *" CarryIn $end
+$var wire 1 +" w1 $end
+$var wire 1 ," w2 $end
+$var wire 1 -" w3 $end
+$upscope $end
+$scope module fa9 $end
+$var wire 1 5 sum $end
+$var wire 1 e CarryOut $end
+$var wire 1 ." A $end
+$var wire 1 /" B $end
+$var wire 1 0" CarryIn $end
+$var wire 1 1" w1 $end
+$var wire 1 2" w2 $end
+$var wire 1 3" w3 $end
+$upscope $end
+$scope module fa10 $end
+$var wire 1 6 sum $end
+$var wire 1 f CarryOut $end
+$var wire 1 4" A $end
+$var wire 1 5" B $end
+$var wire 1 6" CarryIn $end
+$var wire 1 7" w1 $end
+$var wire 1 8" w2 $end
+$var wire 1 9" w3 $end
+$upscope $end
+$scope module fa11 $end
+$var wire 1 7 sum $end
+$var wire 1 g CarryOut $end
+$var wire 1 :" A $end
+$var wire 1 ;" B $end
+$var wire 1 <" CarryIn $end
+$var wire 1 =" w1 $end
+$var wire 1 >" w2 $end
+$var wire 1 ?" w3 $end
+$upscope $end
+$scope module ha3 $end
+$var wire 1 1! sum $end
+$var wire 1 B! CarryOut $end
+$var wire 1 @" A $end
+$var wire 1 A" B $end
+$upscope $end
+$scope module ha4 $end
+$var wire 1 2! sum $end
+$var wire 1 C! CarryOut $end
+$var wire 1 ?! A $end
+$var wire 1 , B $end
+$upscope $end
+$scope module fa12 $end
+$var wire 1 8 sum $end
+$var wire 1 h CarryOut $end
+$var wire 1 - A $end
+$var wire 1 \ B $end
+$var wire 1 B" CarryIn $end
+$var wire 1 C" w1 $end
+$var wire 1 D" w2 $end
+$var wire 1 E" w3 $end
+$upscope $end
+$scope module fa13 $end
+$var wire 1 9 sum $end
+$var wire 1 i CarryOut $end
+$var wire 1 ] A $end
+$var wire 1 /! B $end
+$var wire 1 . CarryIn $end
+$var wire 1 F" w1 $end
+$var wire 1 G" w2 $end
+$var wire 1 H" w3 $end
+$upscope $end
+$scope module fa14 $end
+$var wire 1 : sum $end
+$var wire 1 j CarryOut $end
+$var wire 1 @! A $end
+$var wire 1 ^ B $end
+$var wire 1 / CarryIn $end
+$var wire 1 I" w1 $end
+$var wire 1 J" w2 $end
+$var wire 1 K" w3 $end
+$upscope $end
+$scope module fa15 $end
+$var wire 1 ; sum $end
+$var wire 1 k CarryOut $end
+$var wire 1 _ A $end
+$var wire 1 L" B $end
+$var wire 1 b CarryIn $end
+$var wire 1 M" w1 $end
+$var wire 1 N" w2 $end
+$var wire 1 O" w3 $end
+$upscope $end
+$scope module fa16 $end
+$var wire 1 < sum $end
+$var wire 1 l CarryOut $end
+$var wire 1 P" A $end
+$var wire 1 Q" B $end
+$var wire 1 ` CarryIn $end
+$var wire 1 R" w1 $end
+$var wire 1 S" w2 $end
+$var wire 1 T" w3 $end
+$upscope $end
+$scope module fa17 $end
+$var wire 1 = sum $end
+$var wire 1 m CarryOut $end
+$var wire 1 U" A $end
+$var wire 1 a B $end
+$var wire 1 V" CarryIn $end
+$var wire 1 W" w1 $end
+$var wire 1 X" w2 $end
+$var wire 1 Y" w3 $end
+$upscope $end
+$scope module fa18 $end
+$var wire 1 > sum $end
+$var wire 1 n CarryOut $end
+$var wire 1 Z" A $end
+$var wire 1 [" B $end
+$var wire 1 \" CarryIn $end
+$var wire 1 ]" w1 $end
+$var wire 1 ^" w2 $end
+$var wire 1 _" w3 $end
+$upscope $end
+$scope module ha5 $end
+$var wire 1 3! sum $end
+$var wire 1 D! CarryOut $end
+$var wire 1 3 A $end
+$var wire 1 0 B $end
+$upscope $end
+$scope module fa19 $end
+$var wire 1 ? sum $end
+$var wire 1 o CarryOut $end
+$var wire 1 1 A $end
+$var wire 1 c B $end
+$var wire 1 4 CarryIn $end
+$var wire 1 `" w1 $end
+$var wire 1 a" w2 $end
+$var wire 1 b" w3 $end
+$upscope $end
+$scope module fa20 $end
+$var wire 1 @ sum $end
+$var wire 1 p CarryOut $end
+$var wire 1 d A $end
+$var wire 1 5 B $end
+$var wire 1 0! CarryIn $end
+$var wire 1 c" w1 $end
+$var wire 1 d" w2 $end
+$var wire 1 e" w3 $end
+$upscope $end
+$scope module fa21 $end
+$var wire 1 A sum $end
+$var wire 1 q CarryOut $end
+$var wire 1 6 A $end
+$var wire 1 e B $end
+$var wire 1 A! CarryIn $end
+$var wire 1 f" w1 $end
+$var wire 1 g" w2 $end
+$var wire 1 h" w3 $end
+$upscope $end
+$scope module fa22 $end
+$var wire 1 B sum $end
+$var wire 1 r CarryOut $end
+$var wire 1 i" A $end
+$var wire 1 7 B $end
+$var wire 1 f CarryIn $end
+$var wire 1 j" w1 $end
+$var wire 1 k" w2 $end
+$var wire 1 l" w3 $end
+$upscope $end
+$scope module fa23 $end
+$var wire 1 C sum $end
+$var wire 1 s CarryOut $end
+$var wire 1 m" A $end
+$var wire 1 g B $end
+$var wire 1 1! CarryIn $end
+$var wire 1 n" w1 $end
+$var wire 1 o" w2 $end
+$var wire 1 p" w3 $end
+$upscope $end
+$scope module fa24 $end
+$var wire 1 D sum $end
+$var wire 1 t CarryOut $end
+$var wire 1 q" A $end
+$var wire 1 r" B $end
+$var wire 1 B! CarryIn $end
+$var wire 1 s" w1 $end
+$var wire 1 t" w2 $end
+$var wire 1 u" w3 $end
+$upscope $end
+$scope module ha6 $end
+$var wire 1 4! sum $end
+$var wire 1 E! CarryOut $end
+$var wire 1 v" A $end
+$var wire 1 w" B $end
+$upscope $end
+$scope module ha7 $end
+$var wire 1 5! sum $end
+$var wire 1 F! CarryOut $end
+$var wire 1 C! A $end
+$var wire 1 8 B $end
+$upscope $end
+$scope module ha8 $end
+$var wire 1 6! sum $end
+$var wire 1 G! CarryOut $end
+$var wire 1 h A $end
+$var wire 1 9 B $end
+$upscope $end
+$scope module fa25 $end
+$var wire 1 E sum $end
+$var wire 1 u CarryOut $end
+$var wire 1 i A $end
+$var wire 1 : B $end
+$var wire 1 2 CarryIn $end
+$var wire 1 x" w1 $end
+$var wire 1 y" w2 $end
+$var wire 1 z" w3 $end
+$upscope $end
+$scope module fa26 $end
+$var wire 1 F sum $end
+$var wire 1 v CarryOut $end
+$var wire 1 ; A $end
+$var wire 1 j B $end
+$var wire 1 3! CarryIn $end
+$var wire 1 {" w1 $end
+$var wire 1 |" w2 $end
+$var wire 1 }" w3 $end
+$upscope $end
+$scope module fa27 $end
+$var wire 1 G sum $end
+$var wire 1 w CarryOut $end
+$var wire 1 k A $end
+$var wire 1 D! B $end
+$var wire 1 < CarryIn $end
+$var wire 1 ~" w1 $end
+$var wire 1 !# w2 $end
+$var wire 1 "# w3 $end
+$upscope $end
+$scope module fa28 $end
+$var wire 1 H sum $end
+$var wire 1 x CarryOut $end
+$var wire 1 l A $end
+$var wire 1 o B $end
+$var wire 1 = CarryIn $end
+$var wire 1 ## w1 $end
+$var wire 1 $# w2 $end
+$var wire 1 %# w3 $end
+$upscope $end
+$scope module fa29 $end
+$var wire 1 I sum $end
+$var wire 1 y CarryOut $end
+$var wire 1 m A $end
+$var wire 1 p B $end
+$var wire 1 > CarryIn $end
+$var wire 1 &# w1 $end
+$var wire 1 '# w2 $end
+$var wire 1 (# w3 $end
+$upscope $end
+$scope module fa30 $end
+$var wire 1 J sum $end
+$var wire 1 z CarryOut $end
+$var wire 1 n A $end
+$var wire 1 q B $end
+$var wire 1 B CarryIn $end
+$var wire 1 )# w1 $end
+$var wire 1 *# w2 $end
+$var wire 1 +# w3 $end
+$upscope $end
+$scope module ha9 $end
+$var wire 1 7! sum $end
+$var wire 1 H! CarryOut $end
+$var wire 1 ,# A $end
+$var wire 1 C B $end
+$upscope $end
+$scope module ha10 $end
+$var wire 1 8! sum $end
+$var wire 1 I! CarryOut $end
+$var wire 1 s A $end
+$var wire 1 D B $end
+$upscope $end
+$scope module ha11 $end
+$var wire 1 9! sum $end
+$var wire 1 J! CarryOut $end
+$var wire 1 F! A $end
+$var wire 1 6! B $end
+$upscope $end
+$scope module ha12 $end
+$var wire 1 :! sum $end
+$var wire 1 K! CarryOut $end
+$var wire 1 G! A $end
+$var wire 1 E B $end
+$upscope $end
+$scope module ha13 $end
+$var wire 1 ;! sum $end
+$var wire 1 L! CarryOut $end
+$var wire 1 u A $end
+$var wire 1 F B $end
+$upscope $end
+$scope module fa31 $end
+$var wire 1 K sum $end
+$var wire 1 { CarryOut $end
+$var wire 1 v A $end
+$var wire 1 G B $end
+$var wire 1 ? CarryIn $end
+$var wire 1 -# w1 $end
+$var wire 1 .# w2 $end
+$var wire 1 /# w3 $end
+$upscope $end
+$scope module fa32 $end
+$var wire 1 L sum $end
+$var wire 1 | CarryOut $end
+$var wire 1 w A $end
+$var wire 1 H B $end
+$var wire 1 @ CarryIn $end
+$var wire 1 0# w1 $end
+$var wire 1 1# w2 $end
+$var wire 1 2# w3 $end
+$upscope $end
+$scope module fa33 $end
+$var wire 1 M sum $end
+$var wire 1 } CarryOut $end
+$var wire 1 x A $end
+$var wire 1 I B $end
+$var wire 1 A CarryIn $end
+$var wire 1 3# w1 $end
+$var wire 1 4# w2 $end
+$var wire 1 5# w3 $end
+$upscope $end
+$scope module fa34 $end
+$var wire 1 N sum $end
+$var wire 1 ~ CarryOut $end
+$var wire 1 y A $end
+$var wire 1 J B $end
+$var wire 1 6# CarryIn $end
+$var wire 1 7# w1 $end
+$var wire 1 8# w2 $end
+$var wire 1 9# w3 $end
+$upscope $end
+$scope module fa35 $end
+$var wire 1 O sum $end
+$var wire 1 !! CarryOut $end
+$var wire 1 z A $end
+$var wire 1 7! B $end
+$var wire 1 r CarryIn $end
+$var wire 1 :# w1 $end
+$var wire 1 ;# w2 $end
+$var wire 1 <# w3 $end
+$upscope $end
+$scope module fa36 $end
+$var wire 1 P sum $end
+$var wire 1 "! CarryOut $end
+$var wire 1 H! A $end
+$var wire 1 8! B $end
+$var wire 1 =# CarryIn $end
+$var wire 1 ># w1 $end
+$var wire 1 ?# w2 $end
+$var wire 1 @# w3 $end
+$upscope $end
+$scope module fa37 $end
+$var wire 1 Q sum $end
+$var wire 1 #! CarryOut $end
+$var wire 1 I! A $end
+$var wire 1 4! B $end
+$var wire 1 t CarryIn $end
+$var wire 1 A# w1 $end
+$var wire 1 B# w2 $end
+$var wire 1 C# w3 $end
+$upscope $end
+$scope module ha14 $end
+$var wire 1 <! sum $end
+$var wire 1 M! CarryOut $end
+$var wire 1 E! A $end
+$var wire 1 D# B $end
+$upscope $end
+$scope module ha15 $end
+$var wire 1 =! sum $end
+$var wire 1 N! CarryOut $end
+$var wire 1 J! A $end
+$var wire 1 :! B $end
+$upscope $end
+$scope module fa38 $end
+$var wire 1 R sum $end
+$var wire 1 $! CarryOut $end
+$var wire 1 N! A $end
+$var wire 1 K! B $end
+$var wire 1 ;! CarryIn $end
+$var wire 1 E# w1 $end
+$var wire 1 F# w2 $end
+$var wire 1 G# w3 $end
+$upscope $end
+$scope module fa39 $end
+$var wire 1 S sum $end
+$var wire 1 %! CarryOut $end
+$var wire 1 $! A $end
+$var wire 1 L! B $end
+$var wire 1 K CarryIn $end
+$var wire 1 H# w1 $end
+$var wire 1 I# w2 $end
+$var wire 1 J# w3 $end
+$upscope $end
+$scope module fa40 $end
+$var wire 1 T sum $end
+$var wire 1 &! CarryOut $end
+$var wire 1 %! A $end
+$var wire 1 { B $end
+$var wire 1 L CarryIn $end
+$var wire 1 K# w1 $end
+$var wire 1 L# w2 $end
+$var wire 1 M# w3 $end
+$upscope $end
+$scope module fa41 $end
+$var wire 1 U sum $end
+$var wire 1 '! CarryOut $end
+$var wire 1 &! A $end
+$var wire 1 | B $end
+$var wire 1 M CarryIn $end
+$var wire 1 N# w1 $end
+$var wire 1 O# w2 $end
+$var wire 1 P# w3 $end
+$upscope $end
+$scope module fa42 $end
+$var wire 1 V sum $end
+$var wire 1 (! CarryOut $end
+$var wire 1 '! A $end
+$var wire 1 } B $end
+$var wire 1 N CarryIn $end
+$var wire 1 Q# w1 $end
+$var wire 1 R# w2 $end
+$var wire 1 S# w3 $end
+$upscope $end
+$scope module fa43 $end
+$var wire 1 W sum $end
+$var wire 1 )! CarryOut $end
+$var wire 1 (! A $end
+$var wire 1 ~ B $end
+$var wire 1 O CarryIn $end
+$var wire 1 T# w1 $end
+$var wire 1 U# w2 $end
+$var wire 1 V# w3 $end
+$upscope $end
+$scope module fa44 $end
+$var wire 1 X sum $end
+$var wire 1 *! CarryOut $end
+$var wire 1 )! A $end
+$var wire 1 !! B $end
+$var wire 1 P CarryIn $end
+$var wire 1 W# w1 $end
+$var wire 1 X# w2 $end
+$var wire 1 Y# w3 $end
+$upscope $end
+$scope module fa45 $end
+$var wire 1 Y sum $end
+$var wire 1 +! CarryOut $end
+$var wire 1 *! A $end
+$var wire 1 "! B $end
+$var wire 1 Q CarryIn $end
+$var wire 1 Z# w1 $end
+$var wire 1 [# w2 $end
+$var wire 1 \# w3 $end
+$upscope $end
+$scope module fa46 $end
+$var wire 1 Z sum $end
+$var wire 1 ,! CarryOut $end
+$var wire 1 +! A $end
+$var wire 1 #! B $end
+$var wire 1 <! CarryIn $end
+$var wire 1 ]# w1 $end
+$var wire 1 ^# w2 $end
+$var wire 1 _# w3 $end
+$upscope $end
+$scope module ha16 $end
+$var wire 1 >! sum $end
+$var wire 1 O! CarryOut $end
+$var wire 1 ,! A $end
+$var wire 1 M! B $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+
+#0
+$dumpvars
+b0 !
+0!!
+0!"
+0!#
+b0 "
+0"!
+0""
+0"#
+b0 #
+0#!
+0#"
+0##
+b0 $
+0$!
+0$"
+0$#
+b0 %
+0%!
+0%"
+0%#
+b0 &
+0&!
+0&"
+0&#
+b0 '
+0'!
+0'"
+0'#
+b0 (
+0(!
+0("
+0(#
+b11111111111111111011000111100000 )
+0)!
+0)"
+0)#
+b0 *
+0*!
+0*"
+0*#
+b0 +
+0+!
+0+"
+0+#
+0,
+0,!
+0,"
+0,#
+0-
+z-!
+0-"
+0-#
+0.
+0.!
+0."
+0.#
+0/
+0/!
+0/"
+0/#
+00
+00!
+00"
+00#
+01
+01!
+01"
+01#
+02
+02!
+02"
+02#
+03
+03!
+03"
+03#
+04
+04!
+04"
+04#
+05
+05!
+05"
+05#
+06
+06!
+06"
+06#
+07
+07!
+07"
+07#
+08
+08!
+08"
+08#
+09
+09!
+09"
+09#
+0:
+0:!
+0:"
+0:#
+0;
+0;!
+0;"
+0;#
+0<
+0<!
+0<"
+0<#
+0=
+0=!
+0="
+0=#
+0>
+0>!
+0>"
+0>#
+0?
+0?!
+0?"
+0?#
+0@
+0@!
+0@"
+0@#
+0A
+0A!
+0A"
+0A#
+0B
+0B!
+0B"
+0B#
+0C
+0C!
+0C"
+0C#
+0D
+0D!
+0D"
+0D#
+0E
+0E!
+0E"
+0E#
+0F
+0F!
+0F"
+0F#
+0G
+0G!
+0G"
+0G#
+0H
+0H!
+0H"
+0H#
+0I
+0I!
+0I"
+0I#
+0J
+0J!
+0J"
+0J#
+0K
+0K!
+0K"
+0K#
+0L
+0L!
+0L"
+0L#
+0M
+0M!
+0M"
+0M#
+0N
+0N!
+0N"
+0N#
+0O
+0O!
+0O"
+0O#
+0P
+0P!
+0P"
+0P#
+0Q
+0Q!
+0Q"
+0Q#
+0R
+0R!
+0R"
+0R#
+0S
+0S!
+0S"
+0S#
+0T
+0T!
+0T"
+0T#
+0U
+0U!
+0U"
+0U#
+0V
+0V!
+0V"
+0V#
+0W
+0W!
+0W"
+0W#
+0X
+0X!
+0X"
+0X#
+0Y
+0Y!
+0Y"
+0Y#
+0Z
+0Z!
+0Z"
+0Z#
+z[
+0[!
+0["
+0[#
+0\
+0\!
+0\"
+0\#
+0]
+0]!
+0]"
+0]#
+0^
+0^!
+0^"
+0^#
+0_
+0_!
+0_"
+0_#
+0`
+0`!
+0`"
+0a
+0a!
+0a"
+0b
+0b!
+0b"
+0c
+0c!
+0c"
+0d
+0d!
+0d"
+0e
+0e!
+0e"
+0f
+0f!
+0f"
+0g
+0g!
+0g"
+0h
+0h!
+0h"
+0i
+0i!
+0i"
+0j
+0j!
+0j"
+0k
+0k!
+0k"
+0l
+0l!
+0l"
+0m
+0m!
+0m"
+0n
+0n!
+0n"
+0o
+0o!
+0o"
+0p
+0p!
+0p"
+0q
+0q!
+0q"
+0r
+0r!
+0r"
+0s
+0s!
+0s"
+0t
+0t!
+0t"
+0u
+0u!
+0u"
+0v
+0v!
+0v"
+0w
+0w!
+0w"
+0x
+0x!
+0x"
+0y
+0y!
+0y"
+0z
+0z!
+0z"
+0{
+0{!
+0{"
+0|
+0|!
+0|"
+0}
+0}!
+0}"
+0~
+0~!
+0~"
+$end
+
+#10000
+b1 (
+
+#11000
+b1 "
+b1 &
+b1 +
+
+#21000
+b10 (
+
+#22000
+b10 "
+b10 &
+b10 +
+
+#32000
+b11 (
+
+#33000
+b11 "
+b11 &
+b11 +
+
+#43000
+b100 (
+
+#44000
+b100 "
+b100 &
+b100 +
+
+#54000
+b101 (
+
+#55000
+b101 "
+b101 &
+b101 +
+
+#65000
+b110 (
+
+#66000
+b110 "
+b110 &
+b110 +
+
+#76000
+b111 (
+
+#77000
+b111 "
+b111 &
+b111 +
+
+#87000
+b1000 (
+
+#88000
+b1000 "
+b1000 &
+b1000 +
+
+#98000
+b1001 (
+
+#99000
+b1001 "
+b1001 &
+b1001 +
+
+#109000
+b1010 (
+
+#110000
+b1010 "
+b1010 &
+b1010 +
+
+#120000
+b1011 (
+
+#121000
+b1011 "
+b1011 &
+b1011 +
+
+#131000
+b1100 (
+
+#132000
+b1100 "
+b1100 &
+b1100 +
+
+#142000
+b1101 (
+
+#143000
+b1101 "
+b1101 &
+b1101 +
+
+#153000
+b1110 (
+
+#154000
+b1110 "
+b1110 &
+b1110 +
+
+#164000
+b1111 (
+
+#165000
+b1111 "
+b1111 &
+b1111 +
+
+#175000
+b10000 (
+
+#176000
+b10000 "
+b10000 &
+b10000 +
+
+#186000
+b10001 (
+
+#187000
+b10001 "
+b10001 &
+b10001 +
+
+#197000
+b10010 (
+
+#198000
+b10010 "
+b10010 &
+b10010 +
+
+#208000
+b10011 (
+
+#209000
+b10011 "
+b10011 &
+b10011 +
+
+#219000
+b10100 (
+
+#220000
+b10100 "
+b10100 &
+b10100 +
+
+#230000
+b10101 (
+
+#231000
+b10101 "
+b10101 &
+b10101 +
+
+#241000
+b10110 (
+
+#242000
+b10110 "
+b10110 &
+b10110 +
+
+#252000
+b10111 (
+
+#253000
+b10111 "
+b10111 &
+b10111 +
+
+#263000
+b11000 (
+
+#264000
+b11000 "
+b11000 &
+b11000 +
+
+#274000
+b11001 (
+
+#275000
+b11001 "
+b11001 &
+b11001 +
+
+#285000
+b11010 (
+
+#286000
+b11010 "
+b11010 &
+b11010 +
+
+#296000
+b11011 (
+
+#297000
+b11011 "
+b11011 &
+b11011 +
+
+#307000
+b11100 (
+
+#308000
+b11100 "
+b11100 &
+b11100 +
+
+#318000
+b11101 (
+
+#319000
+b11101 "
+b11101 &
+b11101 +
+
+#329000
+b11110 (
+
+#330000
+b11110 "
+b11110 &
+b11110 +
+
+#340000
+b11111 (
+
+#341000
+b11111 "
+b11111 &
+b11111 +
+
+#351000
+b100000 (
+
+#352000
+b100000 "
+b100000 &
+b100000 +
+
+#362000
+b100001 (
+
+#363000
+b100001 "
+b100001 &
+b100001 +
+
+#373000
+b100010 (
+
+#374000
+b100010 "
+b100010 &
+b100010 +
+
+#384000
+b100011 (
+
+#385000
+b100011 "
+b100011 &
+b100011 +
+
+#395000
+b100100 (
+
+#396000
+b100100 "
+b100100 &
+b100100 +
+
+#406000
+b100101 (
+
+#407000
+b100101 "
+b100101 &
+b100101 +
+
+#417000
+b100110 (
+
+#418000
+b100110 "
+b100110 &
+b100110 +
+
+#428000
+b100111 (
+
+#429000
+b100111 "
+b100111 &
+b100111 +
+
+#439000
+b101000 (
+
+#440000
+b101000 "
+b101000 &
+b101000 +
+
+#450000
+b101001 (
+
+#451000
+b101001 "
+b101001 &
+b101001 +
+
+#461000
+b101010 (
+
+#462000
+b101010 "
+b101010 &
+b101010 +
+
+#472000
+b101011 (
+
+#473000
+b101011 "
+b101011 &
+b101011 +
+
+#483000
+b101100 (
+
+#484000
+b101100 "
+b101100 &
+b101100 +
+
+#494000
+b101101 (
+
+#495000
+b101101 "
+b101101 &
+b101101 +
+
+#505000
+b101110 (
+
+#506000
+b101110 "
+b101110 &
+b101110 +
+
+#516000
+b101111 (
+
+#517000
+b101111 "
+b101111 &
+b101111 +
+
+#527000
+b110000 (
+
+#528000
+b110000 "
+b110000 &
+b110000 +
+
+#538000
+b110001 (
+
+#539000
+b110001 "
+b110001 &
+b110001 +
+
+#549000
+b110010 (
+
+#550000
+b110010 "
+b110010 &
+b110010 +
+
+#560000
+b110011 (
+
+#561000
+b110011 "
+b110011 &
+b110011 +
+
+#571000
+b110100 (
+
+#572000
+b110100 "
+b110100 &
+b110100 +
+
+#582000
+b110101 (
+
+#583000
+b110101 "
+b110101 &
+b110101 +
+
+#593000
+b110110 (
+
+#594000
+b110110 "
+b110110 &
+b110110 +
+
+#604000
+b110111 (
+
+#605000
+b110111 "
+b110111 &
+b110111 +
+
+#615000
+b111000 (
+
+#616000
+b111000 "
+b111000 &
+b111000 +
+
+#626000
+b111001 (
+
+#627000
+b111001 "
+b111001 &
+b111001 +
+
+#637000
+b111010 (
+
+#638000
+b111010 "
+b111010 &
+b111010 +
+
+#648000
+b111011 (
+
+#649000
+b111011 "
+b111011 &
+b111011 +
+
+#659000
+b111100 (
+
+#660000
+b111100 "
+b111100 &
+b111100 +
+
+#670000
+b111101 (
+
+#671000
+b111101 "
+b111101 &
+b111101 +
+
+#681000
+b111110 (
+
+#682000
+b111110 "
+b111110 &
+b111110 +
+
+#692000
+b111111 (
+
+#693000
+b111111 "
+b111111 &
+b111111 +
+
+#703000
+b1000000 (
+
+#704000
+b1000000 "
+b1000000 &
+b1000000 +
+
+#714000
+b1000001 (
+
+#715000
+b1000001 "
+b1000001 &
+b1000001 +
+
+#725000
+b1000010 (
+
+#726000
+b1000010 "
+b1000010 &
+b1000010 +
+
+#736000
+b1000011 (
+
+#737000
+b1000011 "
+b1000011 &
+b1000011 +
+
+#747000
+b1000100 (
+
+#748000
+b1000100 "
+b1000100 &
+b1000100 +
+
+#758000
+b1000101 (
+
+#759000
+b1000101 "
+b1000101 &
+b1000101 +
+
+#769000
+b1000110 (
+
+#770000
+b1000110 "
+b1000110 &
+b1000110 +
+
+#780000
+b1000111 (
+
+#781000
+b1000111 "
+b1000111 &
+b1000111 +
+
+#791000
+b1001000 (
+
+#792000
+b1001000 "
+b1001000 &
+b1001000 +
+
+#802000
+b1001001 (
+
+#803000
+b1001001 "
+b1001001 &
+b1001001 +
+
+#813000
+b1001010 (
+
+#814000
+b1001010 "
+b1001010 &
+b1001010 +
+
+#824000
+b1001011 (
+
+#825000
+b1001011 "
+b1001011 &
+b1001011 +
+
+#835000
+b1001100 (
+
+#836000
+b1001100 "
+b1001100 &
+b1001100 +
+
+#846000
+b1001101 (
+
+#847000
+b1001101 "
+b1001101 &
+b1001101 +
+
+#857000
+b1001110 (
+
+#858000
+b1001110 "
+b1001110 &
+b1001110 +
+
+#868000
+b1001111 (
+
+#869000
+b1001111 "
+b1001111 &
+b1001111 +
+
+#879000
+b1010000 (
+
+#880000
+b1010000 "
+b1010000 &
+b1010000 +
+
+#890000
+b1010001 (
+
+#891000
+b1010001 "
+b1010001 &
+b1010001 +
+
+#901000
+b1010010 (
+
+#902000
+b1010010 "
+b1010010 &
+b1010010 +
+
+#912000
+b1010011 (
+
+#913000
+b1010011 "
+b1010011 &
+b1010011 +
+
+#923000
+b1010100 (
+
+#924000
+b1010100 "
+b1010100 &
+b1010100 +
+
+#934000
+b1010101 (
+
+#935000
+b1010101 "
+b1010101 &
+b1010101 +
+
+#945000
+b1010110 (
+
+#946000
+b1010110 "
+b1010110 &
+b1010110 +
+
+#956000
+b1010111 (
+
+#957000
+b1010111 "
+b1010111 &
+b1010111 +
+
+#967000
+b1011000 (
+
+#968000
+b1011000 "
+b1011000 &
+b1011000 +
+
+#978000
+b1011001 (
+
+#979000
+b1011001 "
+b1011001 &
+b1011001 +
+
+#989000
+b1011010 (
+
+#990000
+b1011010 "
+b1011010 &
+b1011010 +
+
+#1000000
+b1011011 (

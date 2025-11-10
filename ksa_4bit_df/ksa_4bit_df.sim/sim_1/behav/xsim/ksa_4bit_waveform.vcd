@@ -1,0 +1,189 @@
+$date
+   Thu Sep 25 20:51:17 2025
+$end
+
+$version
+  2025.1.0
+  $dumpfile ("ksa_4bit_waveform.vcd") 
+$end
+
+$timescale
+  1ps
+$end
+
+$scope module ksa_4bit_tb $end
+$var reg 4 ! A [3:0] $end
+$var reg 4 " B [3:0] $end
+$var reg 1 # Cin $end
+$var wire 4 $ S [3:0] $end
+$var wire 1 % Cout $end
+$var reg 4 & expected_sum [3:0] $end
+$var reg 1 ' expected_cout $end
+$var wire 5 ( expected_result [4:0] $end
+$var wire 5 ) actual_result [4:0] $end
+$scope module uut $end
+$var wire 4 * A [3:0] $end
+$var wire 4 + B [3:0] $end
+$var wire 1 , Cin $end
+$var wire 4 $ S [3:0] $end
+$var wire 1 % Cout $end
+$var wire 1 - xilinx_isim_temp_0_ln45_assignTransform $end
+$var wire 4 . P0 [3:0] $end
+$var wire 4 / G0 [3:0] $end
+$var wire 4 0 P1 [3:0] $end
+$var wire 4 1 G1 [3:0] $end
+$var wire 4 2 P2 [3:0] $end
+$var wire 4 3 G2 [3:0] $end
+$var wire 4 4 P3 [3:0] $end
+$var wire 4 5 G3 [3:0] $end
+$var wire 4 6 C [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+
+#0
+$dumpvars
+b0 !
+b0 "
+0#
+b0 $
+0%
+bx &
+x'
+bx (
+b0 )
+b0 *
+b0 +
+0,
+0-
+b0 .
+b0 /
+b0 0
+b0 1
+b0 2
+b0 3
+b0 4
+b0 5
+b0 6
+$end
+
+#10000
+b1010 !
+b1101 "
+b111 $
+1%
+b10111 )
+b1010 *
+b1101 +
+1-
+b111 .
+b1000 /
+b111 0
+b1000 1
+b111 2
+b1000 3
+b111 4
+b1000 5
+b1000 6
+
+#20000
+b1111 !
+b1111 "
+1#
+b1111 $
+b111 &
+1'
+b10111 (
+b11111 )
+b1111 *
+b1111 +
+1,
+0-
+b0 .
+b1111 /
+b0 0
+b1111 1
+b0 2
+b1111 3
+b0 4
+b1111 5
+b1111 6
+
+#30000
+b0 !
+b0 "
+0#
+b0 $
+0%
+b1111 &
+b11111 (
+b0 )
+b0 *
+b0 +
+0,
+b0 /
+b0 1
+b0 3
+b0 5
+b0 6
+
+#40000
+b111 !
+b1 "
+b1000 $
+b0 &
+0'
+b0 (
+b1000 )
+b111 *
+b1 +
+b110 .
+b1 /
+b100 0
+b11 1
+b111 3
+b111 5
+b111 6
+
+#50000
+b101 !
+b10 "
+1#
+b100 $
+b1000 &
+b1000 (
+b100 )
+b101 *
+b10 +
+1,
+1-
+b111 .
+b0 /
+b111 0
+b0 1
+b111 2
+b0 3
+b111 4
+b0 5
+b1 6
+
+#60000
+b1000 !
+b1000 "
+0#
+b0 $
+1%
+b10000 )
+b1000 *
+b1000 +
+0,
+0-
+b0 .
+b1000 /
+b0 0
+b1000 1
+b0 2
+b1000 3
+b0 4
+b1000 5
+b1000 6

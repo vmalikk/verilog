@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Mon Nov  3 00:43:21 2025
+# Process ID         : 695040
+# Current directory  : C:/ECE310Fall2025-Projects/Lab_6/Lab_6.runs/synth_1
+# Command line       : vivado.exe -log PISO_8bit.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source PISO_8bit.tcl
+# Log file           : C:/ECE310Fall2025-Projects/Lab_6/Lab_6.runs/synth_1/PISO_8bit.vds
+# Journal file       : C:/ECE310Fall2025-Projects/Lab_6/Lab_6.runs/synth_1\vivado.jou
+# Running On         : TMKC
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : Intel(R) Core(TM) i9-14900K
+# CPU Frequency      : 3187 MHz
+# CPU Physical cores : 24
+# CPU Logical cores  : 32
+# Host memory        : 137167 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 145757 MB
+# Available Virtual  : 71406 MB
+#-----------------------------------------------------------
+source PISO_8bit.tcl -notrace

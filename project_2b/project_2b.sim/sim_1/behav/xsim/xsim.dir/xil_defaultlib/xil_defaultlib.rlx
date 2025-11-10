@@ -1,0 +1,10 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+C:/ECE310Fall2025-Projects/project_2b/project_2b.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,,,,,,,
+C:/ECE310Fall2025-Projects/project_2b/project_2b.srcs/sources_1/new/adder_8bit.v,1760654850,verilog,,C:/ECE310Fall2025-Projects/project_2b/project_2b.srcs/sources_1/new/subtractor_8bit.v,,adder_8bit;fa,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+C:/ECE310Fall2025-Projects/project_2b/project_2b.srcs/sources_1/new/project_2b.v,1760657187,verilog,,,,Project_2b,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+C:/ECE310Fall2025-Projects/project_2b/project_2b.srcs/sources_1/new/subtractor_3bit.v,1760654937,verilog,,C:/ECE310Fall2025-Projects/project_2b/project_2b.srcs/sources_1/new/subtractor_9bit.v,,subtractor_3bit,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+C:/ECE310Fall2025-Projects/project_2b/project_2b.srcs/sources_1/new/subtractor_8bit.v,1760655036,verilog,,,,subtractor_8bit,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+C:/ECE310Fall2025-Projects/project_2b/project_2b.srcs/sources_1/new/subtractor_9bit.v,1760655200,verilog,,C:/ECE310Fall2025-Projects/project_2b/project_2b.srcs/sources_1/new/project_2b.v,,subtractor_9bit,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,

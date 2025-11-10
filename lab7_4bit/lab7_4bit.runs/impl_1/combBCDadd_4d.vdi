@@ -1,0 +1,51 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Mon Nov 10 01:22:51 2025
+# Process ID         : 47004
+# Current directory  : C:/ECE310Fall2025-Projects/lab7_4bit/lab7_4bit.runs/impl_1
+# Command line       : vivado.exe -log combBCDadd_4d.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source combBCDadd_4d.tcl -notrace
+# Log file           : C:/ECE310Fall2025-Projects/lab7_4bit/lab7_4bit.runs/impl_1/combBCDadd_4d.vdi
+# Journal file       : C:/ECE310Fall2025-Projects/lab7_4bit/lab7_4bit.runs/impl_1\vivado.jou
+# Running On         : TMKC
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : Intel(R) Core(TM) i9-14900K
+# CPU Frequency      : 3187 MHz
+# CPU Physical cores : 24
+# CPU Logical cores  : 32
+# Host memory        : 137167 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 145757 MB
+# Available Virtual  : 107546 MB
+#-----------------------------------------------------------
+source combBCDadd_4d.tcl -notrace
+Command: link_design -top combBCDadd_4d -part xc7a35tcpg236-1
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 696.938 ; gain = 0.000
+INFO: [Project 1-479] Netlist was created with Vivado 2025.1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Read ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 787.918 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 788.695 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+4 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+Command: opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7a35t'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 2 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.470 . Memory (MB): peak = 853.113 ; gain = 35.551
+
+Starting Cache Timing Information Task

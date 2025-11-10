@@ -1,0 +1,7 @@
+Running: xsim.dir/rca_4bit_tb_behav/xsimk.exe -simmode gui -wdb rca_4bit_tb_behav.wdb -simrunnum 0 -socket 57711
+Design successfully loaded
+Design Loading Memory Usage: 11016 KB (Peak: 11016 KB)
+Design Loading CPU Usage: 62 ms
+Simulation completed
+Simulation Memory Usage: 12628 KB (Peak: 12628 KB)
+Simulation CPU Usage: 93 ms

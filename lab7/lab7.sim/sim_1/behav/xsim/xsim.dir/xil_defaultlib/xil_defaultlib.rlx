@@ -1,0 +1,7 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+C:/ECE310Fall2025-Projects/lab7/lab7.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,,,,,,,
+C:/ECE310Fall2025-Projects/lab7/lab7.srcs/sim_1/new/comBCDadd_digit_tb.v,1762750501,verilog,,,,combBCDadd_digit_tb,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,
+C:/ECE310Fall2025-Projects/lab7/lab7.srcs/sources_1/new/comBCDadd_digit.v,1762750722,verilog,,C:/ECE310Fall2025-Projects/lab7/lab7.srcs/sim_1/new/comBCDadd_digit_tb.v,,combBCDadd_digit,,,../../../../../../2025.1/Vivado/data/rsb/busdef,,,,,

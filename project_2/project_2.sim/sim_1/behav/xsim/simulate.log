@@ -1,0 +1,109 @@
+Time resolution is 1 ps
+
+
+
+[55000]: TEST CASE  0: A=a5 B=5a C=4e D=33 OP(order of inputs)=00 01 10 11, Del-0: 1, Del-1: 1, Del-2: 1, Del-3: 1
+[85000]: Sending A = 165
+[105000]: Sending B =  90
+[125000]: Sending C =  78
+[145000]: Sending D =  51
+[185000]: PARTIAL FAIL: Result correct but valid high for more than 1 cycle. IGNORE THIS WARNING.
+[195000]: EXPECTED: 126
+[195000]: RECEIVED: 126
+
+
+[315000]: TEST CASE  1: A=e4 B=55 C=d6 D=55 OP(order of inputs)=00 01 10 11, Del-0: 0, Del-1: 1, Del-2: 0, Del-3: 1
+[335000]: Sending A = 228
+[355000]: Sending B =  85
+[365000]: Sending C = 214
+[385000]: Sending D =  85
+[425000]: PARTIAL FAIL: Result correct but valid high for more than 1 cycle. IGNORE THIS WARNING.
+[435000]: EXPECTED:  14
+[435000]: RECEIVED:  14
+
+
+[515000]: TEST CASE  2: A=f5 B=1f C=f0 D=04 OP(order of inputs)=00 01 10 11, Del-0: 1, Del-1: 0, Del-2: 1, Del-3: 0
+[545000]: Sending A = 245
+[555000]: Sending B =  31
+[575000]: Sending C = 240
+[585000]: Sending D =   4
+[625000]: PARTIAL FAIL: Result correct but valid high for more than 1 cycle. IGNORE THIS WARNING.
+[635000]: EXPECTED:  32
+[635000]: RECEIVED:  32
+
+
+[705000]: TEST CASE  3: A=ef B=01 C=0f D=01 OP(order of inputs)=00 01 10 11, Del-0: 0, Del-1: 0, Del-2: 0, Del-3: 0
+[725000]: Sending A = 239
+[735000]: Sending B =   1
+[745000]: Sending C =  15
+[755000]: Sending D =   1
+[795000]: PARTIAL FAIL: Result correct but valid high for more than 1 cycle. IGNORE THIS WARNING.
+[805000]: EXPECTED: 224
+[805000]: RECEIVED: 224
+
+
+[875000]: TEST CASE  4: A=92 B=dd C=26 D=24 OP(order of inputs)=00 01 10 11, Del-0: 0, Del-1: 0, Del-2: 6, Del-3: 0
+[895000]: Sending A = 146
+[905000]: Sending B = 221
+[975000]: Sending C =  38
+[985000]: Sending D =  36
+[1025000]: PARTIAL FAIL: Result correct but valid high for more than 1 cycle. IGNORE THIS WARNING.
+[1035000]: EXPECTED: 293
+[1035000]: RECEIVED: 293
+
+
+[1125000]: TEST CASE  5: A=92 B=56 C=3d D=24 OP(order of inputs)=10 11 01 00, Del-0: 6, Del-1: 1, Del-2: 4, Del-3: 0
+[1205000]: Sending C =  61
+[1225000]: Sending D =  36
+[1275000]: Sending B =  86
+[1285000]: Sending A = 146
+[1325000]: PARTIAL FAIL: Result correct but valid high for more than 1 cycle. IGNORE THIS WARNING.
+[1335000]: EXPECTED: 135
+[1335000]: RECEIVED: 135
+
+
+[1455000]: TEST CASE  6: A=81 B=72 C=9f D=2a OP(order of inputs)=11 10 00 01, Del-0: 0, Del-1: 6, Del-2: 8, Del-3: 0
+[1475000]: Sending D =  42
+[1545000]: Sending C = 159
+[1635000]: Sending A = 129
+[1645000]: Sending B = 114
+[1685000]: PARTIAL FAIL: Result correct but valid high for more than 1 cycle. IGNORE THIS WARNING.
+[1695000]: EXPECTED:  42
+[1695000]: RECEIVED:  42
+
+
+[1765000]: TEST CASE  7: A=fa B=17 C=ff D=12 OP(order of inputs)=11 00 01 10, Del-0: 3, Del-1: 0, Del-2: 0, Del-3: 4
+[1815000]: Sending D =  18
+[1825000]: Sending A = 250
+[1835000]: Sending B =  23
+[1885000]: Sending C = 255
+[1925000]: PARTIAL FAIL: Result correct but valid high for more than 1 cycle. IGNORE THIS WARNING.
+[1935000]: EXPECTED:   0
+[1935000]: RECEIVED:   0
+
+
+[2055000]: TEST CASE  8: A=d4 B=23 C=03 D=f4 OP(order of inputs)=00 10 01 11, Del-0: 5, Del-1: 10, Del-2: 1, Del-3: 7
+[2125000]: Sending A = 212
+[2235000]: Sending C =   3
+[2255000]: Sending B =  35
+[2335000]: Sending D = 244
+[2375000]: PARTIAL FAIL: Result correct but valid high for more than 1 cycle. IGNORE THIS WARNING.
+[2385000]: EXPECTED:   0
+[2385000]: RECEIVED:   0
+
+
+[2465000]: TEST CASE  9: A=e0 B=75 C=82 D=11 OP(order of inputs)=00 01 10 11, Del-0: 5, Del-1: 5, Del-2: 5, Del-3: 5
+[2535000]: Sending A = 224
+[2595000]: Sending B = 117
+[2655000]: Sending C = 130
+[2715000]: Sending D =  17
+[2755000]: PARTIAL FAIL: Result correct but valid high for more than 1 cycle. IGNORE THIS WARNING.
+[2765000]: EXPECTED: 194
+[2765000]: RECEIVED: 194
+
+
+[2815000]: Num Tests                                                                    = 10
+[2815000]: Num Tests Pass (Result and valid behavior correct)                           =  0
+
+
+$finish called at time : 2815 ns : File "C:/ECE310Fall2025-Projects/project_2/project_2.srcs/sim_1/new/project2_tb.v" Line 439
